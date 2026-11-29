@@ -1,14 +1,5 @@
 {
-  "aggiornato_il": "2026-11-28T23:43:59.699289+00:00",
+  "aggiornato_il": "2026-11-29T07:38:38.879815+00:00",
   "fonte": "NASA FIRMS (VIIRS/MODIS, NRT) — filtrato sui confini reali dell'Italia, esclusi i falsi positivi industriali noti, raggruppato per posizione, solo FRP >= 50 MW",
-  "rilevamenti": [
-    {
-      "lat": 45.1472,
-      "lon": 9.9444,
-      "data_ora": "2026-11-28T15:03:00+00:00",
-      "frp": 57.0,
-      "confidenza": "100",
-      "sensore": "MODIS"
-    }
-  ]
+  "rilevamenti": []
 }
